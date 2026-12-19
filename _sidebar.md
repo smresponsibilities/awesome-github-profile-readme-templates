@@ -386,6 +386,7 @@
     - [SmanthBajjuri07](/templates/SmanthBajjuri07.md)
     - [smir45](/templates/smir45.md)
     - [smkamranqadri](/templates/smkamranqadri.md)
+    - [smresponsibilities](/templates/smresponsibilities.md)
     - [soham4abc](/templates/soham4abc.md)
     - [soilshubham](/templates/soilshubham.md)
     - [sourabmaity](/templates/sourabmaity.md)
